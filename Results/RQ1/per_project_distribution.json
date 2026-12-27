@@ -1,0 +1,28 @@
+{
+  "GCC/time": {
+    "AllTechniques": { "median_ratio_about": 1, "improved_projects_at_most": 45, "slower_than_O3_projects_range": [25, 33], "projects_best_exceeds_second_best_by_over_2pct": 39 },
+    "OpenTuner": { "projects_with_best_result": 21 }
+  },
+  "Clang/time": {
+    "AllTechniques": { "median_ratio_range": [0.879, 1.070], "slower_than_O3_projects_range": [18, 53], "projects_with_best_result_per_technique_at_most": 23, "projects_best_exceeds_second_best_by_over_2pct": 38 },
+    "CompilerDream": { "median_ratio": 0.879 },
+    "OpenTuner": { "median_ratio": 1.070 },
+    "RIO": { "median_ratio": 1.056 },
+    "CFSAT": { "median_ratio": 1.036 },
+    "Compiler-R1": { "median_ratio": 1.036 }
+  },
+  "GCC/size": {
+    "AllTechniques": { "median_ratio_range": [1.027, 1.118], "techniques_improving_all_projects": 5, "total_projects": 77 },
+    "CFSCA": { "improved_projects": 72 },
+    "OpenTuner": { "projects_with_best_result": 71 }
+  },
+  "Clang/size": {
+    "AllTechniques": { "techniques_with_median_ratio_above_1": 8, "median_ratio_range_above_1": [1.020, 1.174], "projects_best_exceeds_second_best_by_over_2pct": 6 },
+    "CompilerDream": { "median_ratio": 1.020 },
+    "PDCAT": { "median_ratio": 0.897, "larger_than_Oz_projects": 59 },
+    "OpenTuner": { "median_ratio": 1.174, "improved_projects": 65, "projects_with_best_result_including_ties": 49 },
+    "RIO": { "improved_projects": 65 },
+    "CFSAT": { "improved_projects": 65 },
+    "Compiler-R1": { "improved_projects": 65 }
+  }
+}

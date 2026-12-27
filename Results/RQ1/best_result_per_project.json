@@ -1,0 +1,19 @@
+{
+  "GCC/time": {
+    "BestOfAllTechniques": { "geomean": 1.224, "improved_projects": 63 },
+    "BestOfPDCATAndOpenTuner": { "geomean": 1.195 },
+    "PDCAT": { "geomean": 1.122, "improved_projects": 43 }
+  },
+  "Clang/time": {
+    "BestOfAllTechniques": { "geomean": 1.272, "improved_projects": 68 },
+    "OpenTuner": { "geomean": 1.096, "improved_projects": 58 }
+  },
+  "GCC/size": {
+    "BestOfAllTechniques": { "geomean": 1.133 },
+    "OpenTuner": { "geomean": 1.132 }
+  },
+  "Clang/size": {
+    "BestOfAllTechniques": { "geomean": 1.146, "gain_over_OpenTuner(%)": 0.2 },
+    "OpenTuner": { "geomean": 1.144 }
+  }
+}

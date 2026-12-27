@@ -1,0 +1,8 @@
+{
+  "PDCAT": { "size_feasible": 75, "both_improved_projects": 27, "both_improved_rate(%)": 35.1, "rank_time_only": 1, "rank_constrained": 5 },
+  "CFSCA": { "size_feasible": 74, "both_improved_projects": 21, "both_improved_rate(%)": 27.3, "rank_time_only": 2, "rank_constrained": 6 },
+  "SRTuner": { "size_feasible": 77, "both_improved_projects": 28, "both_improved_rate(%)": 36.4, "rank_time_only": 3, "rank_constrained": 3 },
+  "GroupTuner": { "size_feasible": 72, "both_improved_projects": 33, "both_improved_rate(%)": 42.9, "rank_time_only": 6, "rank_constrained": 1 },
+  "OpenTuner": { "size_feasible": 76, "both_improved_projects": 30, "both_improved_rate(%)": 39.0, "rank_time_only": 5, "rank_constrained": 2 },
+  "RIO": { "size_feasible": 77, "both_improved_projects": 28, "both_improved_rate(%)": 36.4, "rank_time_only": 4, "rank_constrained": 3 }
+}

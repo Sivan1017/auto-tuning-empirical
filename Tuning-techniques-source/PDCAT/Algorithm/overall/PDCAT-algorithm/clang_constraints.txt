@@ -1,0 +1,49 @@
+Strong dependency:
+--loop-simplify -> --lcssa
+--lcssa -> --licm
+--lcssa -> --indvars
+--lcssa -> --loop-rotate
+--lcssa -> --loop-unroll
+--lcssa -> --loop-unroll-and-jam
+--lcssa -> --loop-idiom
+--lcssa -> --loop-deletion
+--lcssa -> --loop-unswitch
+--lcssa -> --simple-loop-unswitch
+--lcssa -> --loop-vectorize
+--lcssa -> --loop-distribute
+--lcssa -> --loop-interchange
+--lcssa -> --loop-fusion
+--lcssa -> --loop-reroll
+--lcssa -> --loop-versioning
+--lcssa -> --loop-versioning-licm
+--lcssa -> --loop-reduce
+--lcssa -> --loop-guard-widening
+--lcssa -> --irce
+--loop-rotate -> --licm
+--inline -> --argpromotion
+--ipsccp -> --ipconstprop
+
+Weak dependency:
+--loop-vectorize -> --indvars
+--loop-vectorize -> --instcombine
+--slp-vectorizer -> --instcombine
+--loop-unroll -> --instcombine
+--licm -> --instcombine
+--inline -> --instcombine
+--gvn -> --early-cse
+--newgvn -> --early-cse
+--globaldce -> --globalopt
+--elim-avail-extern -> --globalopt
+--coro-split -> --coro-cleanup
+--coro-early -> --coro-split
+--coro-elide -> --coro-split
+--loop-data-prefetch -> --indvars
+--loop-simplifycfg -> --loop-simplify
+--loop-predication -> --loop-simplify
+
+Synergistic relationship:
+--loop-simplify and --lcssa
+--dse and --adce
+--early-cse and --early-cse-memssa
+--instcombine and --instsimplify
+--gvn and --sccp

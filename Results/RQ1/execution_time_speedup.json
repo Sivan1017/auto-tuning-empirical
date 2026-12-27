@@ -1,0 +1,21 @@
+{
+  "GCC": {
+    "PDCAT": { "All": 1.122, "cBench": 1.242, "PolyBench": 1.060, "SPEC": 0.991, "AutoPass": 1.102 },
+    "CFSCA": { "All": 1.108, "cBench": 1.265, "PolyBench": 1.026, "SPEC": 0.975, "AutoPass": 0.965 },
+    "SRTuner": { "All": 1.103, "cBench": 1.283, "PolyBench": 0.997, "SPEC": 0.971, "AutoPass": 1.007 },
+    "GroupTuner": { "All": 1.019, "cBench": 1.075, "PolyBench": 0.986, "SPEC": 0.953, "AutoPass": 1.045 },
+    "OpenTuner": { "All": 1.095, "cBench": 1.271, "PolyBench": 1.020, "SPEC": 0.928, "AutoPass": 0.881 },
+    "RIO": { "All": 1.097, "cBench": 1.270, "PolyBench": 0.994, "SPEC": 0.974, "AutoPass": 0.983 }
+  },
+  "Clang": {
+    "PDCAT": { "All": 0.998, "cBench": 1.008, "PolyBench": 0.962, "SPEC": 1.037, "AutoPass": 1.107 },
+    "CFSCA": { "All": 0.982, "cBench": 1.056, "PolyBench": 0.924, "SPEC": 1.015, "AutoPass": 0.734 },
+    "SRTuner": { "All": 1.043, "cBench": 1.092, "PolyBench": 0.977, "SPEC": 1.041, "AutoPass": 1.224 },
+    "GroupTuner": { "All": 0.989, "cBench": 1.037, "PolyBench": 0.906, "SPEC": 1.034, "AutoPass": 1.214 },
+    "OpenTuner": { "All": 1.096, "cBench": 1.119, "PolyBench": 1.050, "SPEC": 1.094, "AutoPass": 1.370 },
+    "RIO": { "All": 1.077, "cBench": 1.095, "PolyBench": 1.052, "SPEC": 1.098, "AutoPass": 1.063 },
+    "CFSAT": { "All": 1.045, "cBench": 1.014, "PolyBench": 1.083, "SPEC": 1.038, "AutoPass": 1.043 },
+    "CompilerDream": { "All": 0.874, "cBench": 0.873, "PolyBench": 0.791, "SPEC": 1.028, "AutoPass": 1.237 },
+    "Compiler-R1": { "All": 1.044, "cBench": 1.017, "PolyBench": 1.077, "SPEC": 1.038, "AutoPass": 1.043 }
+  }
+}

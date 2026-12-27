@@ -1,0 +1,12 @@
+{
+  "GCC": {
+    "All": { "cases": 462, "both_improved": 167, "rate(%)": 36.1 },
+    "cBench": { "rate(%)": 45.3 },
+    "PolyBench": { "rate(%)": 35.6 },
+    "SPEC": { "rate(%)": 15.3 },
+    "AutoPass": { "rate(%)": 27.8 }
+  },
+  "Clang": {
+    "All": { "cases": 231, "both_improved": 91, "rate(%)": 39.4 }
+  }
+}

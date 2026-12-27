@@ -1,0 +1,16 @@
+{
+  "GCC": {
+    "tree-slp-vectorize": { "state": "off", "mean_difference(pp)": 15.7 },
+    "tree-vrp": { "state": "on", "mean_difference(pp)": 10.9 },
+    "store-merging": { "state": "on", "mean_difference(pp)": 9.5 },
+    "schedule-insns": { "state": "off", "mean_difference(pp)": 8.8 },
+    "ree": { "state": "on", "mean_difference(pp)": 7.9 }
+  },
+  "Clang": {
+    "correlated-propagation": { "state": "on", "mean_difference(pp)": 14.0 },
+    "mem2reg": { "state": "on", "mean_difference(pp)": 10.5 },
+    "prune-eh": { "state": "on", "mean_difference(pp)": 9.8 },
+    "dse": { "state": "on", "mean_difference(pp)": 8.5 },
+    "licm": { "state": "on", "mean_difference(pp)": 8.5 }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "CFSAT": { "time_feasible": 52, "both_improved_projects": 47, "both_improved_rate(%)": 61.0, "rank_size_only": 1, "rank_constrained": 1 },
+  "Compiler-R1": { "time_feasible": 39, "both_improved_projects": 34, "both_improved_rate(%)": 44.2, "rank_size_only": 2, "rank_constrained": 2 },
+  "CompilerDream": { "time_feasible": 20, "both_improved_projects": 10, "both_improved_rate(%)": 13.0, "rank_size_only": 3, "rank_constrained": 3 }
+}

@@ -1,0 +1,6 @@
+{
+  "GCC/size": {
+    "num_natural_loops(N_p)": { "spearman_with_relative_gap(G_p)": 0.630 },
+    "max_loop_depth(D_p)": { "spearman_with_relative_gap(G_p)": 0.448 }
+  }
+}

@@ -1,0 +1,1 @@
+This directory intentionally contains no source code: the 12 SPEC CPU2017 Speed projects used in this study are licensed by SPEC and cannot be redistributed. Obtain them directly from SPEC at https://www.spec.org/cpu2017/.
